@@ -30,6 +30,7 @@ More detailed information, please refer to the attachment file and table of cont
 
 
 Table of Contents covers following: 
+
 1 Industry Overview of Wind Turbine Tower Flange 
 
 2 Manufacturing Cost Structure Analysis of Wind Turbine Tower Flange
